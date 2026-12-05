@@ -1,0 +1,682 @@
+{
+  "all_according_to_all_according_to_plant": {
+    "sounds": [
+      {
+        "name": "flowery:all_according_to_all_according_to_plant"
+      }
+    ]
+  },
+  "blingo_blizzard": {
+    "sounds": [
+      {
+        "name": "flowery:blingo_blizzard"
+      }
+    ]
+  },
+  "calling_for_help": {
+    "sounds": [
+      {
+        "name": "flowery:calling_for_help"
+      }
+    ]
+  },
+  "dont_you_like_serving_humans": {
+    "sounds": [
+      {
+        "name": "flowery:dont_you_like_serving_humans"
+      }
+    ]
+  },
+  "flowers_blooms_in_your_heart": {
+    "sounds": [
+      {
+        "name": "flowery:flowers_blooms_in_your_heart"
+      }
+    ]
+  },
+  "flowery": {
+    "sounds": [
+      {
+        "name": "flowery:flowery"
+      }
+    ]
+  },
+  "flowery2": {
+    "sounds": [
+      {
+        "name": "flowery:flowery2"
+      }
+    ]
+  },
+  "forget_it": {
+    "sounds": [
+      {
+        "name": "flowery:forget_it"
+      }
+    ]
+  },
+  "forthefans": {
+    "sounds": [
+      {
+        "name": "flowery:forthefans"
+      }
+    ]
+  },
+  "get_a_chance_1": {
+    "sounds": [
+      {
+        "name": "flowery:get_a_chance_1"
+      }
+    ]
+  },
+  "get_a_chance_2": {
+    "sounds": [
+      {
+        "name": "flowery:get_a_chance_2"
+      }
+    ]
+  },
+  "give_to_you": {
+    "sounds": [
+      {
+        "name": "flowery:give_to_you"
+      }
+    ]
+  },
+  "glue": {
+    "sounds": [
+      {
+        "name": "flowery:glue"
+      }
+    ]
+  },
+  "go_home": {
+    "sounds": [
+      {
+        "name": "flowery:go_home"
+      }
+    ]
+  },
+  "goodbye": {
+    "sounds": [
+      {
+        "name": "flowery:goodbye"
+      }
+    ]
+  },
+  "great_style": {
+    "sounds": [
+      {
+        "name": "flowery:great_style"
+      }
+    ]
+  },
+  "grown_like_a_turnip": {
+    "sounds": [
+      {
+        "name": "flowery:grown_like_a_turnip"
+      }
+    ]
+  },
+  "hah": {
+    "sounds": [
+      {
+        "name": "flowery:hah"
+      }
+    ]
+  },
+  "heh_it_s_my_jarona": {
+    "sounds": [
+      {
+        "name": "flowery:heh_it_s_my_jarona"
+      }
+    ]
+  },
+  "hereicome": {
+    "sounds": [
+      {
+        "name": "flowery:hereicome"
+      }
+    ]
+  },
+  "hereicomesanfrandisc": {
+    "sounds": [
+      {
+        "name": "flowery:hereicomesanfrandisc"
+      }
+    ]
+  },
+  "hereicomesanfrandisco_strong": {
+    "sounds": [
+      {
+        "name": "flowery:hereicomesanfrandisco_strong"
+      }
+    ]
+  },
+  "hereicomesanfrandisco_weak": {
+    "sounds": [
+      {
+        "name": "flowery:hereicomesanfrandisco_weak"
+      }
+    ]
+  },
+  "hey": {
+    "sounds": [
+      {
+        "name": "flowery:hey"
+      }
+    ]
+  },
+  "hey_boys": {
+    "sounds": [
+      {
+        "name": "flowery:hey_boys"
+      }
+    ]
+  },
+  "hey_raly": {
+    "sounds": [
+      {
+        "name": "flowery:hey_raly"
+      }
+    ]
+  },
+  "heyguys": {
+    "sounds": [
+      {
+        "name": "flowery:heyguys"
+      }
+    ]
+  },
+  "heyguysithinkifoundaglue": {
+    "sounds": [
+      {
+        "name": "flowery:heyguysithinkifoundaglue"
+      }
+    ]
+  },
+  "heytherelittleguy": {
+    "sounds": [
+      {
+        "name": "flowery:heytherelittleguy"
+      }
+    ]
+  },
+  "hoo": {
+    "sounds": [
+      {
+        "name": "flowery:hoo"
+      }
+    ]
+  },
+  "huh": {
+    "sounds": [
+      {
+        "name": "flowery:huh"
+      }
+    ]
+  },
+  "huhillshowyou": {
+    "sounds": [
+      {
+        "name": "flowery:huhillshowyou"
+      }
+    ]
+  },
+  "im_falling": {
+    "sounds": [
+      {
+        "name": "flowery:im_falling"
+      }
+    ]
+  },
+  "im_only_trying_to_help_you": {
+    "sounds": [
+      {
+        "name": "flowery:im_only_trying_to_help_you"
+      }
+    ]
+  },
+  "imsorryonceagainikeptaladyinwaiting": {
+    "sounds": [
+      {
+        "name": "flowery:imsorryonceagainikeptaladyinwaiting"
+      }
+    ]
+  },
+  "it": {
+    "sounds": [
+      {
+        "name": "flowery:it"
+      }
+    ]
+  },
+  "its_all_in_a_name": {
+    "sounds": [
+      {
+        "name": "flowery:its_all_in_a_name"
+      }
+    ]
+  },
+  "its_all_yours": {
+    "sounds": [
+      {
+        "name": "flowery:its_all_yours"
+      }
+    ]
+  },
+  "its_so_human": {
+    "sounds": [
+      {
+        "name": "flowery:its_so_human"
+      }
+    ]
+  },
+  "itsme": {
+    "sounds": [
+      {
+        "name": "flowery:itsme"
+      }
+    ]
+  },
+  "itsmeflowery": {
+    "sounds": [
+      {
+        "name": "flowery:itsmeflowery"
+      }
+    ]
+  },
+  "ja_kidding": {
+    "sounds": [
+      {
+        "name": "flowery:ja_kidding"
+      }
+    ]
+  },
+  "jarona1": {
+    "sounds": [
+      {
+        "name": "flowery:jarona1"
+      }
+    ]
+  },
+  "jarona2": {
+    "sounds": [
+      {
+        "name": "flowery:jarona2"
+      }
+    ]
+  },
+  "jarona3": {
+    "sounds": [
+      {
+        "name": "flowery:jarona3"
+      }
+    ]
+  },
+  "jarona4": {
+    "sounds": [
+      {
+        "name": "flowery:jarona4"
+      }
+    ]
+  },
+  "jarona_orange1": {
+    "sounds": [
+      {
+        "name": "flowery:jarona_orange1"
+      }
+    ]
+  },
+  "jarona_orange2": {
+    "sounds": [
+      {
+        "name": "flowery:jarona_orange2"
+      }
+    ]
+  },
+  "kris": {
+    "sounds": [
+      {
+        "name": "flowery:kris"
+      }
+    ]
+  },
+  "last_jarona": {
+    "sounds": [
+      {
+        "name": "flowery:last_jarona"
+      }
+    ]
+  },
+  "leaf_it_to_me": {
+    "sounds": [
+      {
+        "name": "flowery:leaf_it_to_me"
+      }
+    ]
+  },
+  "lend_me_your_power": {
+    "sounds": [
+      {
+        "name": "flowery:lend_me_your_power"
+      }
+    ]
+  },
+  "minipeppers": {
+    "sounds": [
+      {
+        "name": "flowery:minipeppers"
+      }
+    ]
+  },
+  "mostlys": {
+    "sounds": [
+      {
+        "name": "flowery:mostlys"
+      }
+    ]
+  },
+  "my_favorite_two": {
+    "sounds": [
+      {
+        "name": "flowery:my_favorite_two"
+      }
+    ]
+  },
+  "my_human": {
+    "sounds": [
+      {
+        "name": "flowery:my_human"
+      }
+    ]
+  },
+  "my_king": {
+    "sounds": [
+      {
+        "name": "flowery:my_king"
+      }
+    ]
+  },
+  "mysterious_wind": {
+    "sounds": [
+      {
+        "name": "flowery:mysterious_wind"
+      }
+    ]
+  },
+  "no_way_its_your_children": {
+    "sounds": [
+      {
+        "name": "flowery:no_way_its_your_children"
+      }
+    ]
+  },
+  "nonono": {
+    "sounds": [
+      {
+        "name": "flowery:nonono"
+      }
+    ]
+  },
+  "omega_flowery": {
+    "sounds": [
+      {
+        "name": "flowery:omega_flowery"
+      }
+    ]
+  },
+  "powering_up": {
+    "sounds": [
+      {
+        "name": "flowery:powering_up"
+      }
+    ]
+  },
+  "prism_blow": {
+    "sounds": [
+      {
+        "name": "flowery:prism_blow"
+      }
+    ]
+  },
+  "sanfran": {
+    "sounds": [
+      {
+        "name": "flowery:sanfran"
+      }
+    ]
+  },
+  "say_that_again": {
+    "sounds": [
+      {
+        "name": "flowery:say_that_again"
+      }
+    ]
+  },
+  "smile_again": {
+    "sounds": [
+      {
+        "name": "flowery:smile_again"
+      }
+    ]
+  },
+  "sorryaboutthatguys": {
+    "sounds": [
+      {
+        "name": "flowery:sorryaboutthatguys"
+      }
+    ]
+  },
+  "sorryaboutthatlittleguy": {
+    "sounds": [
+      {
+        "name": "flowery:sorryaboutthatlittleguy"
+      }
+    ]
+  },
+  "sorryabouttheguy": {
+    "sounds": [
+      {
+        "name": "flowery:sorryabouttheguy"
+      }
+    ]
+  },
+  "sorrytokeepaladyinwaiting": {
+    "sounds": [
+      {
+        "name": "flowery:sorrytokeepaladyinwaiting"
+      }
+    ]
+  },
+  "sorrytokeepyouladies": {
+    "sounds": [
+      {
+        "name": "flowery:sorrytokeepyouladies"
+      }
+    ]
+  },
+  "sorrytokeepyouwaiting1": {
+    "sounds": [
+      {
+        "name": "flowery:sorrytokeepyouwaiting1"
+      }
+    ]
+  },
+  "sorrytokeepyouwaiting2": {
+    "sounds": [
+      {
+        "name": "flowery:sorrytokeepyouwaiting2"
+      }
+    ]
+  },
+  "spiral_dance": {
+    "sounds": [
+      {
+        "name": "flowery:spiral_dance"
+      }
+    ]
+  },
+  "stingus": {
+    "sounds": [
+      {
+        "name": "flowery:stingus"
+      }
+    ]
+  },
+  "suckle_it_up": {
+    "sounds": [
+      {
+        "name": "flowery:suckle_it_up"
+      }
+    ]
+  },
+  "susie": {
+    "sounds": [
+      {
+        "name": "flowery:susie"
+      }
+    ]
+  },
+  "take_that": {
+    "sounds": [
+      {
+        "name": "flowery:take_that"
+      }
+    ]
+  },
+  "thats_my_dreams": {
+    "sounds": [
+      {
+        "name": "flowery:thats_my_dreams"
+      }
+    ]
+  },
+  "thatsgreat": {
+    "sounds": [
+      {
+        "name": "flowery:thatsgreat"
+      }
+    ]
+  },
+  "the_boys": {
+    "sounds": [
+      {
+        "name": "flowery:the_boys"
+      }
+    ]
+  },
+  "the_diner": {
+    "sounds": [
+      {
+        "name": "flowery:the_diner"
+      }
+    ]
+  },
+  "theyre_eating_my_flesh": {
+    "sounds": [
+      {
+        "name": "flowery:theyre_eating_my_flesh"
+      }
+    ]
+  },
+  "thisguysyourbestfriend": {
+    "sounds": [
+      {
+        "name": "flowery:thisguysyourbestfriend"
+      }
+    ]
+  },
+  "try_my_flavor": {
+    "sounds": [
+      {
+        "name": "flowery:try_my_flavor"
+      }
+    ]
+  },
+  "what_a_predictable_creature": {
+    "sounds": [
+      {
+        "name": "flowery:what_a_predictable_creature"
+      }
+    ]
+  },
+  "with_your_powers_combined": {
+    "sounds": [
+      {
+        "name": "flowery:with_your_powers_combined"
+      }
+    ]
+  },
+  "wow": {
+    "sounds": [
+      {
+        "name": "flowery:wow"
+      }
+    ]
+  },
+  "yes": {
+    "sounds": [
+      {
+        "name": "flowery:yes"
+      }
+    ]
+  },
+  "your_dad": {
+    "sounds": [
+      {
+        "name": "flowery:your_dad"
+      }
+    ]
+  },
+  "yourdadsmybestfriend": {
+    "sounds": [
+      {
+        "name": "flowery:yourdadsmybestfriend"
+      }
+    ]
+  },
+  "youre_a_hero": {
+    "sounds": [
+      {
+        "name": "flowery:youre_a_hero"
+      }
+    ]
+  },
+  "voicenoise_1": {
+    "sounds": [
+      {
+        "name": "flowery:voicenoise_1"
+      }
+    ]
+  },
+  "voicenoise_2": {
+    "sounds": [
+      {
+        "name": "flowery:voicenoise_2"
+      }
+    ]
+  },
+  "voicenoise_3": {
+    "sounds": [
+      {
+        "name": "flowery:voicenoise_3"
+      }
+    ]
+  },
+  "voicenoise_loop": {
+    "sounds": [
+      {
+        "name": "flowery:voicenoise_loop"
+      }
+    ]
+  },
+  "flower_man": {
+    "sounds": [
+      {
+        "name": "flowery:flower_man",
+        "stream": true
+      }
+    ]
+  }
+}

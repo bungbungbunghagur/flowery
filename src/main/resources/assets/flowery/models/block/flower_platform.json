@@ -1,0 +1,21 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "flowery:block/flower_platform",
+    "flower": "flowery:block/flower_platform"
+  },
+  "elements": [
+    {
+      "from": [-8, 8, -8],
+      "to": [24, 16, 24],
+      "faces": {
+        "down": { "uv": [0, 0, 16, 16], "texture": "#flower" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#flower" },
+        "north": { "uv": [0, 0, 16, 4], "texture": "#flower" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#flower" },
+        "west": { "uv": [0, 0, 16, 4], "texture": "#flower" },
+        "east": { "uv": [0, 0, 16, 4], "texture": "#flower" }
+      }
+    }
+  ]
+}

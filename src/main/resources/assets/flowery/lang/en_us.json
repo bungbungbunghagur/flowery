@@ -1,0 +1,20 @@
+{
+  "key.categories.flowery": "Flowery",
+  "key.flowery.jarona": "Jarona",
+  "key.flowery.ja_kidding": "Ja Kidding",
+  "key.flowery.mysterious_wind": "Mysterious Wind",
+  "key.flowery.fast_run": "Fast Run",
+  "key.flowery.ja_pummel": "Ja-Pummel",
+  "key.flowery.omega": "Omega Flowery (on/off)",
+  "key.flowery.prism_blow": "Prism Blow",
+  "key.flowery.serious_voice": "Serious Talking (on/off)",
+  "key.flowery.platforms": "Flower Platforms (on/off)",
+  "death.attack.jarona": "%1$s was jaronated",
+  "death.attack.jarona.player": "%1$s was jaronated by %2$s",
+  "death.attack.mysterious_wind": "%1$s was blown away",
+  "death.attack.mysterious_wind.player": "%1$s was blown away by %2$s",
+  "death.attack.ja_pummel": "%1$s was pummeled",
+  "death.attack.ja_pummel.player": "%1$s was pummeled by %2$s",
+  "death.attack.prism_blow": "%1$s was cut down by a leaf",
+  "death.attack.prism_blow.player": "%1$s was cut down by %2$s's Prism Blow"
+}
